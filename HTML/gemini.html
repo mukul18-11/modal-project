@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Proficiency Table</title>
+    <style>
+        /* Use a nice font for the whole page */
+        body {
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center; /* Center the table horizontally */
+            padding-top: 50px;
+            background-color: #f4f7f6;
+        }
+
+        /* Style the table itself */
+        table {
+            width: 60%; /* Make the table take up 60% of the container's width */
+            border-collapse: collapse; /* Merges the borders of cells into a single border */
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Adds a subtle shadow for a modern look */
+            background-color: white;
+        }
+
+        /* Style both header cells (th) and data cells (td) */
+        th, td {
+            /* This is the key part for adding space inside the cells */
+            padding: 12px 15px; /* Adds 12px of space top/bottom and 15px left/right */
+            
+            border: 1px solid #dd36; /* Adds a light grey border to each cell */
+            text-align: left; /* Aligns the text to the left */
+        }
+
+        /* Style the header cells specifically */
+        th {
+            background-color: #009849; /* A nice green for the header background */
+            color: #ffffff; /* White text for the header */
+            font-size: 18px;
+        }
+
+        /* Style the data rows for better readability */
+        td {
+            font-size: 16px;
+        }
+
+        /* Add "zebra stripes" to the table rows for easier reading */
+        tr:nth-child(even) {
+            background-color: #f3f3f3;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <tr>
+            <caption>My progress</caption>
+            <th>
+                S.No.
+            </th>
+            <th>
+                Subject
+            </th>
+            <th>
+                Proficiency
+            </th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>OOPS</td>
+            <td>3/10</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>OS</td>
+            <td>0/10</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>DBMS</td>
+            <td>1/10</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>CN</td>
+            <td>0/10</td>
+        </tr>
+    </table>
+
+</body>
+</html>
